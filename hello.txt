@@ -1,1 +1,1 @@
-Today is my first day to learn git.
+Today is my first day to learn git.And I successfully pushed it to GitHub!
